@@ -1,0 +1,80 @@
+{
+    "site": {
+        "nome": "Barbearia Elite",
+        "tagline": "Clique, agende e pague em 3 passos"
+    },
+    "contato": {
+        "telefone": "(11) 99999-9999",
+        "email": "contato@barbeariaelite.com.br",
+        "endereco": "Rua das Flores, 123 - Bairro Jardim, São Paulo - SP"
+    },
+    "horarios": {
+        "segunda": "09:00 - 19:00",
+        "terca": "09:00 - 19:00",
+        "quarta": "09:00 - 19:00",
+        "quinta": "09:00 - 19:00",
+        "sexta": "09:00 - 19:00",
+        "sabado": "09:00 - 17:00",
+        "domingo": "Fechado"
+    },
+    "servicos": [
+        {
+            "id": "corte-basico",
+            "nome": "Corte Básico",
+            "descricao": "Corte clássico com tesoura e máquina",
+            "preco": 45.00,
+            "duracao": "30 min"
+        },
+        {
+            "id": "highbrow",
+            "nome": "Highbrow",
+            "descricao": "Corte premium com modelagem facial",
+            "preco": 85.00,
+            "duracao": "45 min"
+        },
+        {
+            "id": "barbe-completa",
+            "nome": "Barba Completa",
+            "descricao": "Modelagem e aparar da barba",
+            "preco": 60.00,
+            "duracao": "30 min"
+        },
+        {
+            "id": "premium",
+            "nome": "Pacote Premium",
+            "descricao": "Corte + Barba + Hidratação",
+            "preco": 120.00,
+            "duracao": "60 min"
+        },
+        {
+            "id": "hidratacao-beard",
+            "nome": "Hidratação Beard",
+            "descricao": "Mascarilla hidratante para barba",
+            "preco": 55.00,
+            "duracao": "30 min"
+        },
+        {
+            "id": "depilacao",
+            "nome": "Depilação",
+            "descricao": "Remoção completa de pelos",
+            "preco": 75.00,
+            "duracao": "45 min"
+        }
+    ],
+    "redes_sociais": {
+        "instagram": "https://instagram.com/barbeariaelite",
+        "whatsapp": "https://wa.me/5511999999999"
+    },
+    "pix": {
+        "chave": "contato@barbeariaelite.com.br",
+        "nome": "Barbearia Elite",
+        "cidade": "São Paulo, SP"
+    },
+    "configuracoes": {
+        "mostrar_formulario": true,
+        "mostrar_servicos": true,
+        "mostrar_redes_sociais": true,
+        "imagem_hero": "https://images.unsplash.com/photo-1609634717277-4e0beca4d8cd?w=500&h=500&fit=crop&crop=face",
+        "backup_ativo": true
+    }
+}

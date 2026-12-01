@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado - Barbearia Elite</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        .thankyou-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 70px;
+        }
+        .thankyou-card {
+            background: var(--preto);
+            padding: 4rem 3rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            max-width: 600px;
+        }
+        .thankyou-icon {
+            font-size: 5rem;
+            margin-bottom: 1.5rem;
+            color: var(--dourado);
+        }
+        .thankyou-card h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .thankyou-card p {
+            color: var(--cinza-claro);
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        .thankyou-details {
+            background: var(--preto-escuro);
+            padding: 2rem;
+            border-radius: 10px;
+            margin: 2rem 0;
+            font-family: monospace;
+        }
+        .thankyou-details p {
+            color: var(--branco);
+            margin: 0.5rem 0;
+        }
+        .thankyou-details .label {
+            color: var(--dourado);
+        }
+        .btn-home {
+            margin-top: 1rem;
+        }
+        @media (max-width: 768px) {
+            .thankyou-card {
+                padding: 3rem 2rem;
+            }
+            .thankyou-icon {
+                font-size: 4rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Barbearia <span class="logo-highlight">Elite</span></h1>
+            </div>
+        </div>
+    </header>
+
+    <div class="thankyou-container">
+        <div class="thankyou-card">
+            <div class="thankyou-icon">✓</div>
+            <h2>Agendamento Realizado com Sucesso!</h2>
+            <p>Obrigado por escolher a Barbearia Elite. Seu agendamento foi configurado e o pagamento foi processado.</p>
+
+            <div class="thankyou-details">
+                <p><span class="label">ID do Agendamento:</span> <span id="agendamento-id">AG001</span></p>
+                <p><span class="label">Cliente:</span> <span id="cliente-nome">Nome do Cliente</span></p>
+                <p><span class="label">Serviço:</span> <span id="servico-nome">Serviço Selecionado</span></p>
+                <p><span class="label">Data:</span> <span id="agendamento-data">DD/MM/AAAA</span></p>
+                <p><span class="label">Horário:</span> <span id="agendamento-hora">HH:MM</span></p>
+                <p><span class="label">Valor Pago:</span> <span id="agendamento-valor">R$ 0,00</span></p>
+            </div>
+
+            <p>🕒 <strong>Lembrete:</strong> Chegue 10 minutos antes do horário marcado.</p>
+            <p>📱 Estamos aqui para você! Qualquer dúvida, entre em contato.</p>
+
+            <a href="index.html" class="btn btn-primary btn-home">Novo Agendamento</a>
+        </div>
+    </div>
+
+    <script>
+        // Receber dados do agendamento (em produção, viria via URL params ou API)
+        const params = new URLSearchParams(window.location.search);
+        const agendamentoId = params.get('id') || 'AG001';
+
+        document.getElementById('agendamento-id').textContent = agendamentoId;
+    </script>
+</body>
+</html>

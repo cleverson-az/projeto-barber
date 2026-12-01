@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Elite - Agende seu Corte</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto+Slab:wght@700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Barbearia <span class="logo-highlight">Elite</span></h1>
+                <p class="logo-tagline">Clique, agende e pague em 3 passos</p>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#agendar">Agendar</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <div class="nav-mob">
+                <span class="btn-cart">🛒</span>
+                <span class="btn-mob">☰</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h2 class="hero-title">Suas sertanejas receitas começam aqui</h2>
+                <p class="hero-subtitle">Barbearia Elite - Profissionalismo e estilo para o homem moderno</p>
+                <a href="#agendar" class="btn btn-primary">Agende agora</a>
+            </div>
+            <div class="hero-img">
+                <img src="https://images.unsplash.com/photo-1609634717277-4e0beca4d8cd?w=500&h=500&fit=crop&crop=face" alt="Barbeiro trabalhando">
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="section services-section">
+        <div class="container">
+            <h2 class="section-title">Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>Corte Básico</h3>
+                    <p>Corte clássico com tesoura e máquina</p>
+                    <span class="service-price">R$ 45,00</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔖</div>
+                    <h3>Highbrow</h3>
+                    <p>Corte premium com modelagem facial</p>
+                    <span class="service-price">R$ 85,00</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🪒</div>
+                    <h3>Barba Completa</h3>
+                    <p>Modelagem e aparar da barba</p>
+                    <span class="service-price">R$ 60,00</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💈</div>
+                    <h3>Pacote Premium</h3>
+                    <p>Corte + Barba + Hidratação</p>
+                    <span class="service-price">R$ 120,00</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🧔</div>
+                    <h3>Hidratação Beard</h3>
+                    <p>Mascarilla hidratante para barba</p>
+                    <span class="service-price">R$ 55,00</span>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⏱️</div>
+                    <h3>Depilação</h3>
+                    <p>Removal completa de pelos</p>
+                    <span class="service-price">R$ 75,00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agendar Section - Formulário Aberto -->
+    <section id="agendar" class="section agendar-section">
+        <div class="container">
+            <h2 class="section-title">Agende seu Horário</h2>
+            <div class="agendar-container">
+                <div class="agendar-form">
+                    <form id="agendarForm" class="agendar-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="nome">Nome Completo *</label>
+                                <input type="text" id="nome" name="nome" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone *</label>
+                                <input type="tel" id="telefone" name="telefone" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="servico">Serviço *</label>
+                                <select id="servico" name="servico" required>
+                                    <option value="">Selecione...</option>
+                                    <option value="corte-basico">Corte Básico - R$ 45,00</option>
+                                    <option value="highbrow">Highbrow - R$ 85,00</option>
+                                    <option value="barbe-completa">Barba Completa - R$ 60,00</option>
+                                    <option value="premium">Pacote Premium - R$ 120,00</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="data">Data *</label>
+                                <input type="date" id="data" name="data" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="hora">Horário *</label>
+                                <select id="hora" name="hora" required>
+                                    <option value="">Selecione...</option>
+                                    <option value="09:00">09:00</option>
+                                    <option value="10:00">10:00</option>
+                                    <option value="11:00">11:00</option>
+                                    <option value="12:00">12:00</option>
+                                    <option value="14:00">14:00</option>
+                                    <option value="15:00">15:00</option>
+                                    <option value="16:00">16:00</option>
+                                    <option value="17:00">17:00</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="observacoes">Observações</label>
+                                <textarea id="observacoes" name="observacoes" rows="2"></textarea>
+                            </div>
+                        </div>
+                        <div class="form-footer">
+                            <button type="submit" class="btn btn-primary">Continuar para Pagamento</button>
+                        </div>
+                    </form>
+
+                    <!-- Payment Section - Hidden by default -->
+                    <div id="paymentSection" class="payment-section hidden">
+                        <h3>Pagamento via PIX</h3>
+                        <div id="qrCodeContainer" class="qr-container">
+                            <!-- QR Code será gerado aqui -->
+                        </div>
+                        <div class="payment-info">
+                            <p class="total-value">Total: <span id="totalValue">R$ 0,00</span></p>
+                            <p class="payment-hint">Escaneie o código QR acima com o seu aplicativo de bancos para pagar</p>
+                            <button id="confirmarPagamento" class="btn btn-secondary">Confirmar Pagamento</button>
+                            <button id="cancelarPagamento" class="btn btn-outline">-cancelar-</button>
+                        </div>
+                    </div>
+
+                    <!-- Success Section - Hidden by default -->
+                    <div id="successSection" class="success-section hidden">
+                        <div class="success-icon">✓</div>
+                        <h3>Agendamento Realizado!</h3>
+                        <p>Seu agendamento foi confirmado com sucesso.</p>
+                        <p id="confirmationDetails"></p>
+                        <button id="novoAgendamento" class="btn btn-primary">Novo Agendamento</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="section sobre-section">
+        <div class="container">
+            <div class="sobre-container">
+                <div class="sobre-img">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415b04?w=500&h=500&fit=crop" alt="Barbearia Elite">
+                </div>
+                <div class="sobre-content">
+                    <h2 class="section-title">Sobre a Barbearia Elite</h2>
+                    <p>Fundada em 2015, a Barbearia Elite é um espaço voltado para o verdadeiro homem que valoriza sua imagem profissional e pessoal.</p>
+                    <ul class="sobre-list">
+                        <li>✓ Técnicas artesanais e modernas</li>
+                        <li>✓ Produtos de alta qualidade</li>
+                        <li>✓ Criança gratuito na hora</li>
+                        <li>✓ Ambiente relaxante e aconchegante</li>
+                        <li>✓ Agendamento 100% online</li>
+                    </ul>
+                    <a href="#contato" class="btn btn-secondary">Fale conosco</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="section contato-section">
+        <div class="container">
+            <h2 class="section-title">Contato</h2>
+            <div class="contato-container">
+                <div class="contato-info">
+                    <div class="contato-item">
+                        <h3>📍 Endereço</h3>
+                        <p>Rua das Flores, 123<br>Bairro Jardim<br>São Paulo - SP</p>
+                    </div>
+                    <div class="contato-item">
+                        <h3>📞 Telefone</h3>
+                        <p>(11) 99999-9999</p>
+                    </div>
+                    <div class="contato-item">
+                        <h3>📧 E-mail</h3>
+                        <p>contato@barbeariaelite.com.br</p>
+                    </div>
+                    <div class="contato-item">
+                        <h3>🕒 Horário</h3>
+                        <p>Seg a Sex: 09h - 19h<br>Sáb: 09h - 17h<br>Dom: Fechado</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <h3>Siga-nos nas redes</h3>
+                    <div class="social-grid">
+                        <a href="https://instagram.com" target="_blank" class="social-btn instagram">
+                            <span class="social-icon">📷</span> Instagram
+                        </a>
+                        <a href="https://wa.me/5511999999999" target="_blank" class="social-btn whatsapp">
+                            <span class="social-icon">💬</span> WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-logo">
+                <h3>Barbearia Elite</h3>
+                <p>Seu agendamento online e pagamento via PIX</p>
+            </div>
+            <div class="footer-links">
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#agendar">Agendar</a>
+                <a href="#contato">Contato</a>
+            </div>
+            <div class="footer-social">
+                <a href="#" class="social-icon">📷</a>
+                <a href="#" class="social-icon">💬</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Barbearia Elite. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
